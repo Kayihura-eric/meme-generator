@@ -1,0 +1,59 @@
+main{
+    width: 90%;
+    margin: 30px auto;  
+}
+.form{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+.form > label{
+    text-transform: capitalize;
+    font-weight: bold;
+}
+input{
+    border: 1px solid gainsboro;
+    padding: 10px;
+    border-radius: 5px;
+}
+.meme-button{
+    width: 90%;
+    padding: 10px 15px;
+    background-color: purple;
+    color: white;
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.meme {
+  width: 90%;
+  position: relative; /* Important! Makes this the positioning context */
+  display: inline-block; /* Wraps tightly around the image */
+}
+
+.meme img {
+  display: block; /* Removes extra space below image */
+  width: 100%; /* Makes image responsive */
+}
+
+.meme span {
+  position: absolute; /* Positions relative to .meme container */
+  left: 50%; /* Centers horizontally */
+  transform: translateX(-50%); /* Perfect centering */
+  
+  /* Meme text styling */
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  text-align: center;
+  width: 90%; /* Prevents text from touching edges */
+}
+.top {
+  top: 20px; /* Distance from top */
+}
+
+.bottom {
+  bottom: 20px; /* Distance from bottom */
+}

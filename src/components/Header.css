@@ -1,0 +1,16 @@
+.header{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: purple;
+    padding: .5em 1em;
+}
+.header > img{
+    width: 60px;
+}
+.header > h3{
+    color: white;
+    margin-left: 10px;
+    text-transform: capitalize;
+}
